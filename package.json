@@ -16,11 +16,11 @@
 		"indoor-sensors"
 	],
 	"dependencies": {
-		"bme680-sensor": "^1.1.0"
+		"bme680-sensor": "1.1.0"
 	},
 	"overrides": {
 		"i2c-bus": {
-			"nan": "^2.17.0"
+			"nan": "^2.30.0"
 		}
 	}
 }
